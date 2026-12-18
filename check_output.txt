@@ -1,0 +1,24 @@
+Author checks. No platform checker verdict. Assertions enabled.
+Python 3.12.3; g++ 13.3.0.
+
+finite.py
+seed 13 matches and nodes (6, 1462) multiplicities 31
+seed 19 matches and nodes (6, 10607) multiplicities 31
+seed 23 matches and nodes (6, 29700) multiplicities 31
+sheets 6 endpoint/triple checks 60
+sheets 7 endpoint/triple checks 84
+sheets 8 endpoint/triple checks 112
+sheets 9 endpoint/triple checks 144
+sheets 10 endpoint/triple checks 180
+rejected 60 repeated-cycle controls; direct interval 106..182 checked
+
+rows.cpp
+13: fixed-order nodes 36385; per initial shift 1 1 1 1 1 1
+19: fixed-order nodes 2052222; per initial shift 1 1 1 1 1 1
+23: fixed-order nodes 74611862; per initial shift 1 1 1 1 1 1
+
+audit.py
+residue tests {13: 24, 19: 24, 23: 24}
+recurrence tests {6: 720, 7: 1008, 8: 1344, 9: 1728, 10: 2160}
+158 inverse checks, including reversed lists
+78 malformed or noncanonical inputs rejected
